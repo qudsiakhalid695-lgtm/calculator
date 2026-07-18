@@ -1,0 +1,63 @@
+div{
+    width: 100px;
+    height: 100px;
+    background-color: bisque;
+    /* transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-in; */
+    position: absolute;
+    top: 100px;
+    left: 40px;
+    /* transform: rotate(90deg); */
+    animation-name: colorAnimate;
+    animation-duration:2s;
+animation-delay:0.25s;
+animation-iteration-count:infinite;
+/* animation-timing-function:linear; */
+animation-direction: reverse;
+}
+/* @media (width:600px) {
+    div{
+        background-color: rebeccapurple;
+    }
+    
+}
+@media(min-width : 600px){
+    div{
+        background-color: black;
+    }
+}
+@media (max-width : 500px) {
+    div{
+        background-color: blue;
+    }
+    
+} */
+/* @media (min-width : 200px) and (max-width : 300px) {
+    div{
+        background-color: mediumvioletred;
+    }
+    
+} */
+ /* div:hover{
+    background-color: rosybrown;
+    font-size: 20px;
+    /* transform: scaleX(2); */
+        /* transform: translateX(-200px); */
+    /* transform: skew(90deg); */
+ /* }
+ div:active{
+    background-color: darkgreen;
+ } */ 
+
+ @keyframes colorAnimate{
+    from  {
+        left: 0px;
+         background-color: bisque;
+        }
+    to    {
+        left: 200px;
+         background-color: brown;
+        }
+ }    
+ 

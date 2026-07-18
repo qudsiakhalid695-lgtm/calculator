@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+ <script>
+    let a = true; 
+    let b = a ||= 19;
+    let c = false;
+    let d = c ||= 10;
+    let e = undefined;
+    let f = e ||= 11;
+    let g = 1;
+    let h = g ||= 10;
+    document.getElementById('demo').innerHTML = b;
+        document.getElementById('demo1').innerHTML = d;
+        document.getElementById('demo2').innerHTML = f;
+        document.getElementById('demo3').innerHTML = h;
+
+ </script>
+
+</body>
+</html>

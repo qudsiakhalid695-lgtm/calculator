@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <script>
+        let arr = [1,2,3,4,5];
+        arr.forEach(function(val,index) {
+            document.getElementById('demo').innerHTML += index + "=" + val +"<br>";
+        }
+    );
+
+    let names = ['Ali','Sara','Qudsia'];
+    names.forEach(function(val,index,array){
+        document.getElementById('demo1').innerHTML += index + "=" + val + "=>" + array + "<br>"; 
+    }
+)
+
+let array1 = [2,4,6,8];
+array1.forEach((val1) =>{
+    document.getElementById('demo2').innerHTML += val1*val1 + "<br>";
+});
+
+let square = (val) =>{
+    document.getElementById('demo3').innerHTML += (val*val) + "<br>"; 
+}
+let arrr = [3,6,9];
+arrr.forEach(square);
+
+    </script>
+</body>
+</html>

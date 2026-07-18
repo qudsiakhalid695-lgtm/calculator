@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="simp.jpg" alt="blb" id="image">
+    <p id="name">Hello Ladiess</p>
+    <a href="https://google.com">Google</a>
+    <button type="submit">Save</button>
+    <script>
+        let x = document.querySelector('#image');
+        let y = x.getAttribute('src');
+        console.log(y);
+        let a = document.querySelector('#name');
+        let b = a.getAttribute('id');
+        console.log(b);
+         let aa = document.querySelector('a');
+         let bb = aa.getAttribute('href');
+         console.log(bb);
+         let q = document.querySelector('button');
+        console.log(q.getAttribute('type'));
+    </script>
+</body>
+</html>

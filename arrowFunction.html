@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <script>
+        let add = (a,b) => {
+            return a+b;
+        }
+        let ress = add(2,4);
+        document.getElementById('demo').innerHTML = ress;
+
+        let print = (num1,num2) =>{
+            let res = "";
+            for(let i = num1; i < num2; i++ ){
+                 res += i;
+            }
+            return res;
+        }
+         let num1 = prompt('enters numbers');
+         let num2 = prompt('enters numbers');
+         document.getElementById('demo2').innerHTML = print(num1,num2);
+          
+        let multiply = (c,d) =>{
+            return c*d;
+        }
+        let result = multiply(5,9);
+        document.getElementById('demo3').innerHTML = result;
+
+        // let vowels = (argu) => {
+        //     let reee = 0;
+        //     for(let i = 0; i<argu.length; i++){
+        //         if(argu[i] == 'a' || argu[i] == 'e' || argu[i] == 'i' || argu[i] == 'o'){
+        //             reee ++;
+        //         }
+        //     }
+        //     return reee;
+        // }
+        // let argu = prompt('Enter a word');
+        // document.getElementById('demo4').innerHTML = vowels(argu);
+
+        //another method
+        function vowels(word){
+            let reee = 0;
+            for(let el of word){
+                if(el === 'a' || el === 'e' || el === 'i' || el === 'o' || el === 'u'){
+                    reee++;
+                }
+            }
+            return reee;
+        } 
+        let word = prompt('Enter a word');
+        document.getElementById('demo4').innerHTML = vowels(word);
+
+    </script>
+</body>
+</html>

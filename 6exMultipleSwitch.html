@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        let day = '4';
+        switch(day){
+            case 0:
+            case 6: 
+            text = 'Weekend';
+            break;
+            case 1: 
+            case 2: 
+            case 3: 
+            case 4: 
+            case 5: 
+            text = 'Working day';
+            break;
+            default: 
+            text = 'Invalid day';
+        }
+        document.getElementById('demo').innerHTML = text;
+    </script>
+</body>
+</html>

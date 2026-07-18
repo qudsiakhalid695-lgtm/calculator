@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+<script>
+        // let string = 'Ali "Doe"';
+        // let sen = "I'm alright";
+        // let length = string.length;
+        // // document.getElementById('demo').innerHTML = string;
+        //         // document.getElementById('demo').innerHTML = sen;
+        //         document.getElementById('demo').innerHTML = length;
+        //         document.getElementById('demo1').innerHTML = string[5];
+        //         document.getElementById('demo2').innerHTML = `Hello`;
+        let person = {
+            name : 'Ali',
+            age : 20
+        };
+        // let res = ` ${person.name} is ${person.age} years old.`;
+
+        document.getElementById('demo').innerHTML = `${person.name} is ${person.age} years old` ;
+        document.getElementById('demo1').innerHTML = 'Qudsia\nKhalid';
+                document.getElementById('demo2').innerHTML = 'Qudsia\tKhalid';
+                document.getElementById('demo3').innerHTML = (`Sum is ${2+4}`);
+
+        console.log('Qudsia\nKhalid');
+    </script>
+</body>
+</html>

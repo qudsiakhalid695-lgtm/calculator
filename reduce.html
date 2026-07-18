@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <script>
+        let nums = [2,4,6,8];
+        let result = nums.reduce( (prev,curr) =>{
+            return prev + curr;
+        });
+        document.getElementById('demo').innerHTML = result;
+
+        //2nd
+        let marks = [24,35,65,13,34];
+        let res = marks.reduce( (prev,curr) =>{
+            return prev < curr ? prev : curr;
+        });
+        document.getElementById('demo1').innerHTML = res;
+    </script>
+</body>
+</html>

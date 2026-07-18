@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+    <script>
+        //withount paranthesis
+        function name(){
+            // document.getElementById('demo').innerHTML = 'Qudsia Khalid';
+            console.log('hello');
+        }
+        name();
+        name();
+        function print(){
+            for(let i = 1; i<5; i++){
+                document.getElementById('demo1').innerHTML  += i + '<br>';
+            }
+        }
+        print();
+        function odd(){
+            let num = 3;
+            if(num % 2 != 0){
+                document.getElementById('demo2').innerHTML = 'Is odd';
+            }
+            else{
+                document.getElementById('demo2').innerHTML = 'Is even';
+            }
+        }
+        odd();
+
+
+        //return case
+        function message(){
+            return 'hello';
+        }
+        let name1 = message();
+        document.getElementById('demo3').innerHTML = name1;
+        
+        function multiply1(){
+            return 5*4;
+        }
+        let mul = multiply1();
+        console.log(mul);
+
+        function add(){
+            let sum = 5 + 4;
+            return  sum;
+        }
+        let res = add();
+        document.getElementById('demo4').innerHTML = res;
+
+        function printed(){
+            let output = "";
+            for(let i =0; i<5;i++){
+                output += i+ "<br>";
+            }
+            return output;
+        }
+        let result = printed();
+        document.getElementById('demo5').innerHTML = result;
+    
+    </script>
+</body>
+</html>

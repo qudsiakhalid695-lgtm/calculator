@@ -1,0 +1,48 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+        let x = 20;
+        let x = 222; //error shows 
+        {
+            let x = 100; //block code 
+            document.getElementById('demo').innerHTML = x;
+        }
+                    document.getElementById('demo1').innerHTML = x;
+
+    </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+        <p id="demo"></p>
+    <script>
+         var x = 20;
+        {
+             var x = 30;
+                    document.getElementById('demo').innerHTML = x;
+
+
+        }
+
+        document.getElementById('demo').innerHTML = x;
+    </script>
+</body>
+</html>
+
+ //is me let k sath kiya tu ans 20 aya mtlb ye access ni kr skta ouside the block lakin jb var k sath kiya tu 30 aya mtlb wo kr skta ha

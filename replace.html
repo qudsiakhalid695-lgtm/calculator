@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+        let string = 'I love dogs';
+        let str = 'mangogogo';
+        // let stri = str.replace('go','lo');
+        let stri = str.replaceAll('go', 'lo');
+        let res = string.replace('dogs','cats');
+        document.getElementById('demo').innerHTML = res;
+        document.getElementById('demo1').innerHTML = stri;
+    </script>
+</body>
+</html>

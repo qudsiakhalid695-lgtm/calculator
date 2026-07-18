@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        let marks = [85,97,44,37,76,60];
+        let sum=0;
+        // for(let i = 0;i<marks.length; i++){
+        //     sum+=marks[i];
+        // }
+        //             let average = (sum / marks.length); 
+
+        // document.getElementById('demo').innerHTML = `Average of numbers is ${average}` ;
+
+        //Another method:
+        for(let el of marks){
+            sum+= el;
+        }
+        let average = (sum / marks.length);
+                 document.getElementById('demo').innerHTML = `Average of numbers is ${average}` ;
+
+    </script>
+</body>
+</html>

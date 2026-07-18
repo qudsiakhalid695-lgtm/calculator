@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="form" id="myform">
+        <input type="text" id="username">
+        <button>submit</button>
+    </form>
+    <p id="message"></p>
+    <p id="msg"></p>
+    <button id="btn">Hower Me</button>
+    <script>
+        let form = document.querySelector('#myform');
+        let name = document.querySelector('#username');
+        let msg = document.querySelector('#message');
+        form.onsubmit = function(event){
+            event.preventDefault();
+            if(name.value == ""){
+                msg.innerHTML = 'Please enter username';
+            }
+            else{
+                msg.innerHTML = 'Form submitted';
+            }
+        }
+        let bb = document.querySelector("#btn");
+        let pp = document.querySelector("#msg");
+        bb.onmouseover = function(){
+           pp.innerHTML = 'Shown'; 
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #6c969d;
+    text-align: center;
+}
+h1{
+    padding-top: 20px;
+}
+.container{
+    height:70vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;  
+  
+    
+
+}
+.calculator{
+    height: 450px;
+    width: 330px;
+    display: inline-block;
+   text-align: center;
+   /* padding-top: 90px; */
+   margin-top: 100px;
+   /* border: 2px solid #37505c; */
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    border: none;
+    border-radius: 8px;
+
+
+   
+}
+.display{
+    height: 25%;
+    width: 90%;
+    margin-top: 10px;
+    background-color: #2d0320;
+    border: none;
+    border-radius: 8px;
+    text-align: start;
+    margin-left: 14px;
+    margin-top: 20px;
+}
+.display:hover{
+    background-color: #37505c;
+}
+.expression{
+    height: 30%;
+    width: 100%;
+    margin-left: 10px;
+    padding-top: 14px;
+     color: #d3d3d3;
+    font-size: 18px;
+}
+
+.result{
+    text-align: end;
+    height: 60%;
+    margin-right: 28px;
+     padding-top: 14px;
+     color: #d3d3d3;
+    font-size: 20px;
+
+}
+.buttons{
+    /* margin-top: 20px; */
+    padding-top: 46px;
+    display: grid;
+    grid-template-columns: repeat(5, 54px);
+    grid-gap: 8px;
+    text-align: center;
+    margin-left: 12px;
+}
+.op-btn{
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2d0320;
+    color: #fffcf7;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.op-btn:hover{
+    background-color: #37505c;
+    box-shadow: 0 0 1rem  rgba(0,0,0,0.2);
+
+}
+#btn1{
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2d0320;
+    color: #fffcf7;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+#btn1:hover{
+    background-color: #37505c;
+    box-shadow: 0 0 1rem  rgba(0,0,0,0.2);
+}
+#btn2{
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2d0320;
+    color: #fffcf7;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+#btn2:hover{
+    background-color: #37505c;
+    box-shadow: 0 0 1rem  rgba(0,0,0,0.2);
+}
+.control-btn{
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2d0320;
+    color: #fffcf7;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.control-btn:hover{
+    background-color: #37505c;
+    box-shadow: 0 0 1rem  rgba(0,0,0,0.2);
+
+}
+.num-btn{
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2d0320;
+    color: #fffcf7;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.num-btn:hover{
+    background-color: #37505c;
+    box-shadow: 0 0 1rem  rgba(0,0,0,0.2);
+
+}
+.res-btn{
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2d0320;
+    color: #fffcf7;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.res-btn:hover{
+    background-color: #37505c;
+    box-shadow: 0 0 1rem  rgba(0,0,0,0.2);
+
+}
+.control1-btn{
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2d0320;
+    color: #fffcf7;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.control1-btn:hover{
+    background-color: #37505c;
+    box-shadow: 0 0 1rem  rgba(0,0,0,0.2);
+
+}

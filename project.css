@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: black;
+    color: white;
+    /* display: inline-block; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.logo-nav{
+    width: 100px;
+    height: 50px;
+    background-image: url('aa.jpg');
+    background-size: cover;
+    /* border: 1.5px solid transparent; */
+}
+.logo-nav:hover{
+    border: 1.5px solid white;
+}
+.icon{
+    display: flex;
+    align-items: center;
+}
+.one{
+    color: #cccccc;
+    font-size: 0.9rem;
+    margin-left: 17px;
+}
+.two{
+ color: white;
+ font-size: 1rem;
+}
+.address:hover{
+        border: 1.5px solid white;
+
+}
+.search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+}
+.search:hover{
+    border: 4px solid rgb(205, 153, 50) ;
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: rgb(205, 153, 50);
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color: black;
+}
+.country{
+    display: flex;
+}
+#flag{
+    width: 20px;
+    height: 20px;
+    background-image: url('flag.png');
+    background-size: cover;
+    text-align: center;
+}
+#LANG{
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    background-color: black;
+    color: whitesmoke;
+}
+.country:hover{
+       border: 1.5px solid white;
+
+}
+.box5{
+    align-content: center;
+}
+.box5:hover{
+            border: 1.5px solid white;
+
+}
+.sign{
+        color: whitesmoke;
+        font-size:0.8rem ;
+        margin-left: 5px;
+
+}
+.accounts{
+    background-color: black;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+.returns{
+    color: whitesmoke;
+        font-size:0.8rem ;
+}
+.orders{
+    color: white;
+    font-weight: bold;
+    font-size: 0.95rem;
+
+}
+.box7{
+    display: flex;
+    font-size: 0.85rem;
+    font-weight: 700px;
+    align-items: end;
+}
+.box6:hover{
+            border: 1.5px solid white;
+
+}
+.box7 i{
+    font-size: 30px;
+}
+.box7:hover{
+       border: 1.5px solid white;
+
+}
+.pannel{
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.items{
+    color: white;
+    font-weight: bold;
+    display: flex;
+    
+}
+.para {
+    display: flex;
+    width: 70%;
+    color: whitesmoke;
+}
+.para p{
+        margin-left: 30px;
+        font-size: 0.9rem;
+}
+.service{
+    font-size: 1rem;
+    color: white;
+    font-weight: bold;
+}
+.hero-section{
+    background-image: url('simp.jpg');
+    height: 400px;
+    background-size: cover;
+    
+}

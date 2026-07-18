@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="demo">Heading1</h1>
+    <h2 id="demo1">Hello Woprld!</h2>
+    <p>Orange</p>
+    <p>Mango</p>
+    <p>Grapes</p>
+    <div>
+        <h2 class="one">melon</h2>
+        <h3 class="one">gareek</h3>
+        <div>
+            <p class="one">Yellow</p>
+        </div>
+    </div>
+    <p id="demo2">HII</p>
+    <P id="demo3">HELLO</P>
+    <p id="demo4">HEYY</p>
+    <ul>
+        <li>Green</li>
+        <li>Blue</li>
+        <li>Orange</li>
+    </ul>
+    <div class="card">Card1</div>
+    <div class="card">Card2</div>
+    <div class="card">Card3</div>
+    <script>
+        document.querySelector('#demo');
+        document.querySelector('#demo1').innerHTML = 'Hello World!!';
+        let x = document.querySelector('p');
+        console.log(x);
+        document.querySelector('p').style.color = 'red';
+        document.querySelector('p').innerHTML = 'Apple';
+        let xx = document.querySelectorAll('div');
+        console.log(xx);
+        xx[0].style.color = 'green';
+        xx[1].style.color = 'blue';
+        let y = document.querySelectorAll('p');
+        // y[5].innerHTML = 'yeyyy';
+        y.forEach(function(p){
+            p.style.color = 'red';
+        });
+        let a = document.querySelectorAll('ul');
+        a[0].style.color ='red';
+        let c = document.querySelectorAll('div');
+        c.forEach(function(x){
+            x.style.backgroundColor = 'yellow';
+        });
+    </script>
+</body>
+</html>

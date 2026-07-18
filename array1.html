@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+        const cars = ['VOLVO', 'BMW'];
+        cars[4] = 'ALTO';
+        const array = new Array(40);
+        // const cars = [];
+        // cars[0] ='BMW';
+        // cars[1] = 'VOLVO';
+        // const cars = new Array('BMW' , 'VOLVO');
+        // cars[0] = 'ALTO';
+        // document.getElementById('demo').innerHTML = "i like" +cars;
+        // document.getElementById('demo').innerHTML = typeof cars;
+        // document.getElementById('demo').innerHTML = cars[cars.length - 1]; //to access last element
+        // document.getElementById('demo').innerHTML = cars.toString();
+        for(let i = 0; i<cars.length; i++){
+            document.getElementById('demo').innerHTML += (`I like ${cars[i]} <br> `); 
+            document.getElementById('demo1').innerHTML = array;
+        }
+    </script>
+</body>
+</html>

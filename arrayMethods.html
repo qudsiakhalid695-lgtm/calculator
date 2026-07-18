@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+    <p id="demo6"></p>
+    <p id="demo7"></p>
+    <p id="demo8"></p>
+    <p id="demo9"></p>
+    <p id="demo10"></p>
+    <p id="demo11"></p>
+    <script>
+        // array length or size
+        let array = ['Ali', 'Ayesha','Hamza'];
+        document.getElementById('demo').innerHTML = array.length;
+        // array toString method
+        let names = [1,2,3,4,5,6];
+        document.getElementById('demo1').innerHTML = names.toString();
+        //to access element by index wise
+        document.getElementById('demo2').innerHTML = array.at(-1); //it gives last element but in arr[-1] it gives undefined
+        //.push() to add element at the end
+        names.push('qudsia khalid');;
+        document.getElementById('demo3').innerHTML = names;
+        //.pop() to remove element at the end
+        array.pop()
+        document.getElementById('demo4').innerHTML = array;
+        //.shift() to remove first elemnt and shifts all elements towards left
+        let food = ['juice','choco','biscuit','shake'];
+        food.shift();
+        document.getElementById('demo5').innerHTML = food;
+        //.umshift() adds element at first and shift all to right
+        food.unshift('almond');
+        document.getElementById('demo6').innerHTML = food;
+        //array1.concat(array2,array3)to join arrays
+        document.getElementById('demo7').innerHTML = array.concat(names,food);
+        //.slice() to cut part and show it
+        document.getElementById('demo8').innerHTML = food.slice(0,1);
+        //splice to select index and then delete  and then add 
+        let numm =[1,2,3,4,5,6];
+        document.getElementById('demo9').innerHTML = numm.splice(2,2,101,102); //it actually shows only deleted num and when you get updated array it will change according to
+        document.getElementById('demo10').innerHTML = numm;
+        //now to add only by splice
+        let ele = [2,4,6,8,];
+        let ress = ele.splice(2,0,101,103);
+        document.getElementById('demo11').innerHTML = ress;//it doesnot show any elemnt bcz it just shows deleted element
+        document.getElementById('demo11').innerHTML = ress;
+        
+
+    </script>
+</body>
+</html>

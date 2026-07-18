@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <script>
+        let text1 = 'A';
+        let text2 = 'B';
+        let result = text1 < text2;
+        let first = 20;
+        let second = 30;
+        let results = first < second;
+        document.getElementById('demo').innerHTML = 'is A is less than B?' + result;
+        document.getElementById('demo1').innerHTML = results;
+        document.getElementById('demo2').innerHTML = '22' < '13';
+    </script>
+</body>
+</html>

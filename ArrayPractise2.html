@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        let items = [250,645,300,900,50];
+        let offer;
+        for(let i = 0; i<items.length; i++){
+            offer = items[i] / 10;
+            items[i] = items[i] - offer;
+
+        }
+        document.getElementById('demo').innerHTML = items;
+
+        // Another method
+    //     let i = 0;
+    //     for(let el of items){
+    //         offer = el /10;
+    //       items[i] = items[i] - offer;
+    //             document.getElementById('demo').innerHTML = items;
+    // i++;
+    // }
+    </script>
+</body>
+</html>
